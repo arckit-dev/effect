@@ -53,7 +53,7 @@
     "prepare": "husky"
   },
   "peerDependencies": {
-    "effect": ">=3"
+    "effect": ">=4"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
@@ -65,7 +65,7 @@
     "@semantic-release/git": "^11.0.1",
     "@size-limit/file": "^14.3.0",
     "@vitest/coverage-v8": "^5.1.2",
-    "effect": "^3.0.0",
+    "effect": "^4.2.1",
     "husky": "^9.1.7",
     "knip": "^6.53.0",
     "lint-staged": "^17.7.0",
