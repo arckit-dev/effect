@@ -6,8 +6,8 @@ Effect Schema utilities for domain modeling with branded types.
 [![npm downloads](https://img.shields.io/npm/dm/@arckit/effect)](https://www.npmjs.com/package/@arckit/effect)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@arckit/effect)](https://bundlephobia.com/package/@arckit/effect)
 [![codecov](https://codecov.io/gh/arckit-dev/effect/graph/badge.svg)](https://codecov.io/gh/arckit-dev/effect)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Effect](https://img.shields.io/badge/Effect-3-black)](https://effect.website/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Effect](https://img.shields.io/badge/Effect-4-black)](https://effect.website/)
 
 ## 📑 Table of Contents
 
@@ -35,11 +35,11 @@ import { defineModel } from '@arckit/effect';
 import { Schema } from 'effect';
 
 const Firstname = defineModel(
-  Schema.NonEmptyTrimmedString,
+  Schema.Trimmed.check(Schema.isNonEmpty()).pipe(Schema.brand('Firstname')),
   (input) => input.charAt(0).toUpperCase() + input.slice(1).toLowerCase()
 );
 
-const firstname = Firstname('jean'); // 'Jean' (branded NonEmptyTrimmedString)
+const firstname = Firstname('jean'); // 'Jean' (branded string)
 ```
 
 Use `Model.TypeOf` and `Model.EncodedOf` to extract types:
@@ -63,7 +63,7 @@ const validation = Schema.Struct({
 
 | Parameter | Description |
 |-----------|-------------|
-| `schema` | An Effect `Schema.Schema` defining the domain type |
+| `schema` | An Effect `Schema` defining the domain type |
 | `transform` | Optional function to transform the input before decoding (e.g., normalize casing) |
 
 Returns a `Model<S>` — a callable that decodes input through the schema, with a `.schema` property for validation use.
