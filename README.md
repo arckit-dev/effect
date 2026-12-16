@@ -6,7 +6,7 @@ Effect Schema utilities for domain modeling with branded types.
 [![npm downloads](https://img.shields.io/npm/dm/@arckit/effect)](https://www.npmjs.com/package/@arckit/effect)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@arckit/effect)](https://bundlephobia.com/package/@arckit/effect)
 [![codecov](https://codecov.io/gh/arckit-dev/effect/graph/badge.svg)](https://codecov.io/gh/arckit-dev/effect)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Effect](https://img.shields.io/badge/Effect-3-black)](https://effect.website/)
 
 ## 📑 Table of Contents
